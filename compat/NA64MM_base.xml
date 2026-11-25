@@ -2,10 +2,6 @@
 
 <lccdd>
 
-    <define>
-        <constant name="HCALWidth" value="582.0*mm" />
-    </define>
-
     <display>
         <vis name="MMDefaultVis" alpha="1.0" r="0.0" g="0.0" b="0.0" showDaughters="true" visible="false"/>
      </display>

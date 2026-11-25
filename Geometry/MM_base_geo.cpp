@@ -21,6 +21,9 @@ static Ref_t create_element(Detector& theDetector, xml_h xml_ent, SensitiveDetec
     	const double PosX = module.attr<double>(_Unicode(posx), 0.0);
     	const double PosY = module.attr<double>(_Unicode(posy), 0.0);
     	const double PosZ = module.attr<double>(_Unicode(posz), 0.0);
+    	const double RotX = module.attr<double>(_Unicode(rotx), 0.0);
+    	const double RotY = module.attr<double>(_Unicode(roty), 0.0);
+    	const double RotZ = module.attr<double>(_Unicode(rotz), 0.0);
     	const double Witdh = module.attr<double>(_Unicode(width), 0.0);
     	const double Height = module.attr<double>(_Unicode(height), 0.0);
     	const double Depth = module.attr<double>(_Unicode(depth), 0.0);
@@ -112,9 +115,9 @@ static Ref_t create_element(Detector& theDetector, xml_h xml_ent, SensitiveDetec
     	zoffset += epoThick;
     	modAss.placeVolume(botVol, Position(0.0, 0.0, zoffset + botThick * 0.5));
 
-    	auto mod_pos = Position(PosX, PosY, PosZ);
-		auto mod_rot = RotationZYX(RotZ, RotY, RotX);
-		auto mod_transf = Transform3D(mod_pos, mod_rot);
+    	auto mpos = Position(PosX, PosY, PosZ);
+		auto mrot = RotationZYX(RotZ, RotY, RotX);
+		auto mod_transf = Transform3D( mrot, mpos);
 		PlacedVolume modPlaced = envelope.placeVolume(modAss, mod_transf);
 		modPlaced.addPhysVolID("system", x_det.id()).addPhysVolID("moduleid", module.id());
     }
