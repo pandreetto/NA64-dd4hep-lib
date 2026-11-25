@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<lccdd>
+
+    <define>
+        <constant name="HCALWidth" value="582.0*mm" />
+    </define>
+
+    <display>
+        <vis name="MMDefaultVis" alpha="1.0" r="0.0" g="0.0" b="0.0" showDaughters="true" visible="false"/>
+     </display>
+
+    <detectors>
+        <detector id="5" name="NA64MM" type="NA64MM_base" readout="NA64MMReadout">
+            <envelope vis="MMDefaultVis">
+                <shape type="Assembly"/>
+            </envelope>
+
+            <module id="0" posx="-0.84*mm" posy="25.18*mm" posz="-17856.82*mm"
+                    rotx="0.0*degree" roty="0.0*degree" rotz="0.0*degree"
+                    width="150.*mm" height="150.*mm" depth="11.5*mm"
+                    absRadius="64.0*mm" innerRadius="60.0*mm" filmThickness="0.05*mm"
+                    gasLength="6.0*mm" sensorWidth="80.0*mm" copperThickness="0.035*mm"
+                    readoutThickness="0.018*mm" pcbThickness="0.075*mm"
+                    plThickness="0.1*mm" epoxyThickness="0.1*mm"
+                    hcombThickness="3.0*mm" bottomThickness="0.018*mm"/>
+
+            <module id="1" posx="-9.19*mm" posy="5.48*mm" posz="-16895.82*mm"
+                    rotx="0.0*degree" roty="0.0*degree" rotz="0.0*degree"
+                    width="150.*mm" height="150.*mm" depth="11.5*mm"
+                    absRadius="64.0*mm" innerRadius="60.0*mm" filmThickness="0.05*mm"
+                    gasLength="6.0*mm" sensorWidth="80.0*mm" copperThickness="0.035*mm"
+                    readoutThickness="0.018*mm" pcbThickness="0.05*mm"
+                    plThickness="0.075*mm" epoxyThickness="0.05*mm"
+                    hcombThickness="3.0*mm" bottomThickness="0.005*mm"/>
+
+        </detector>
+    </detectors>
+
+    <readouts>
+        <readout name="NA64MMReadout">
+            <segmentation type="NoSegmentation" />
+            <id>system:4,moduleid:4,layerid:12,cellid:12</id>
+        </readout>
+    </readouts>
+
+</lccdd>
+        
