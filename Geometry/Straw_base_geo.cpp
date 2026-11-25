@@ -51,6 +51,7 @@ static Ref_t create_element(Detector& theDetector, xml_h xml_ent, SensitiveDetec
 		Tube gasTube { wireThick, r2, sLength * 0.5 };
 		Volume gasTVol { "GasVol", gasTube, theDetector.material("StrawGas") };
 		gasTVol.setVisAttributes(theDetector, "StrawGasVis");
+		gasTVol.setSensitiveDetector(sens_det);
 
 		Tube wireTube { 0, wireThick, sLength * 0.5 };
 		Volume wireTVol { "WireVol", wireTube, theDetector.material("Tungsten") };
