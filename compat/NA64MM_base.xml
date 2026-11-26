@@ -2,6 +2,15 @@
 
 <lccdd>
 
+    <define>
+        <constant name="DefAbsRadius" value="64.0*mm" />
+        <constant name="DefInnerRadius" value="60.0*mm" />
+        <constant name="DefMicroWidth" value="250.*mm" />
+        <constant name="DefMicroHeight" value="90.*mm" />
+        <constant name="DefFilmThickness" value="0.05*mm" />
+        <constant name="DefGasLength" value="6.0*mm" />
+    </define>
+
     <display>
         <vis name="MMDefaultVis" alpha="1.0" r="0.0" g="0.0" b="0.0" showDaughters="true" visible="false"/>
      </display>
@@ -12,20 +21,33 @@
                 <shape type="Assembly"/>
             </envelope>
 
-            <module id="0" posx="-0.84*mm" posy="25.18*mm" posz="-17856.82*mm"
-                    rotx="0.0*degree" roty="0.0*degree" rotz="0.0*degree"
+            <!-- Example of MicromegasDesign::kSmall2021 -->
+            <module id="0" profile="0"
+                    posx="-0.84*mm" posy="25.18*mm" posz="-17856.82*mm"
                     width="150.*mm" height="150.*mm" depth="11.5*mm"
-                    absRadius="64.0*mm" innerRadius="60.0*mm" filmThickness="0.05*mm"
-                    gasLength="6.0*mm" sensorWidth="80.0*mm" copperThickness="0.035*mm"
+                    activeWidth="80.0*mm" activeHeight="80.0*mm"
+                    activeRotation="-45.0*degree" copperThickness="0.035*mm"
                     readoutThickness="0.018*mm" pcbThickness="0.075*mm"
                     plThickness="0.1*mm" epoxyThickness="0.1*mm"
                     hcombThickness="3.0*mm" bottomThickness="0.018*mm"/>
 
-            <module id="1" posx="-9.19*mm" posy="5.48*mm" posz="-16895.82*mm"
-                    rotx="0.0*degree" roty="0.0*degree" rotz="0.0*degree"
+            <!-- Example of MicromegasDesign::kSmall2024 -->
+            <module id="1" profile="0"
+                    posx="-9.19*mm" posy="5.48*mm" posz="-16895.82*mm"
                     width="150.*mm" height="150.*mm" depth="11.5*mm"
-                    absRadius="64.0*mm" innerRadius="60.0*mm" filmThickness="0.05*mm"
-                    gasLength="6.0*mm" sensorWidth="80.0*mm" copperThickness="0.035*mm"
+                    activeWidth="80.0*mm" activeHeight="80.0*mm"
+                    activeRotation="-45.0*degree" copperThickness="0.035*mm"
+                    readoutThickness="0.018*mm" pcbThickness="0.05*mm"
+                    plThickness="0.075*mm" epoxyThickness="0.05*mm"
+                    hcombThickness="3.0*mm" bottomThickness="0.005*mm"/>
+
+            <!-- Example of MicromegasDesign::kLarge2021 -->
+            <module id="2" profile="1"
+                    posx="-479.70*mm" posy="-3.05*mm" posz="8944.58*mm"
+                    width="300.*mm" height="150.*mm" depth="11.5*mm"
+                    activeWidth="240.0*mm" activeHeight="80.0*mm"
+                    microWidth="250.*mm" microHeight="90.*mm"            
+                    copperThickness="0.035*mm"
                     readoutThickness="0.018*mm" pcbThickness="0.05*mm"
                     plThickness="0.075*mm" epoxyThickness="0.05*mm"
                     hcombThickness="3.0*mm" bottomThickness="0.005*mm"/>
