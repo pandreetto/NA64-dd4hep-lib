@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<lccdd>
+    <display>
+        <vis name="TriggerDefaultVis" alpha="1.0" r="0.0" g="0.0" b="0.0" showDaughters="true" visible="false"/>
+     </display>
+
+    <detectors>
+        <detector id="6" name="NA64Trigger" type="NA64Trigger_base" readout="NA64TriggerReadout">
+            <envelope vis="TriggerDefaultVis">
+                <shape type="Assembly"/>
+            </envelope>
+            <module id="0" name="S0" profile="0"
+                    posx="3.5*mm" posy="4.1*mm" posz="-18518.32*mm"
+                    radius="16.0*mm" thickness="1.5*mm"/>
+            <module id="1" name="S1" profile="0"
+                    posx="-4.3*mm" posy="-4.6*mm" posz="-17235.02*mm"
+                    radius="16.0*mm" thickness="1.5*mm"/>
+            <module id="2" name="S2" profile="0"
+                    posx="-295.0*mm" posy="-1.4*mm" posz="77.98*mm"
+                    radius="16.0*mm" thickness="1.5*mm"/>
+            <module id="3" name="S3" profile="0"
+                    posx="-347.7*mm" posy="-0.7*mm" posz="2607.08*mm"
+                    radius="16.0*mm" thickness="1.5*mm"/>
+            <module id="4" name="V0" profile="1"
+                    posx="4.70*mm" posy="-2.70*mm" posz="-17364.77*mm"
+                    width="100.0*mm" height="100.0*mm"
+                    radius="20.0*mm" thickness="10.0*mm"/>
+            <module id="5" name="V1" profile="1"
+                    posx="-347.70*mm" posy="-0.7*mm" posz="2581.03*mm"
+                    width="100.0*mm" height="100.0*mm"
+                    radius="20.0*mm" thickness="10.0*mm"/>
+        </detector>
+    </detectors>
+
+    <readouts>
+        <readout name="NA64TriggerReadout">
+            <segmentation type="NoSegmentation" />
+            <id>system:4,moduleid:28</id>
+        </readout>
+    </readouts>
+
+</lccdd>
+        
