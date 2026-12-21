@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<lccdd>
+
+    <define>
+        <constant name="DefWidth" value="102.4*mm" />
+        <constant name="DefHeight" value="102.4*mm" />
+        <constant name="DefDepth" value="5.3*mm" />
+        <constant name="DefBodyDepth" value="1.2*mm" />
+        <constant name="DefCopperThickness" value="0.005*mm" />
+    </define>
+
+    <display>
+        <vis name="GEMDefaultVis" alpha="1.0" r="0.0" g="0.0" b="0.0" showDaughters="true" visible="false"/>
+     </display>
+
+    <detectors>
+        <detector id="5" name="NA64GEM" type="NA6GEM_base" readout="NA64GEMReadout">
+            <envelope vis="GEMDefaultVis">
+                <shape type="Assembly"/>
+            </envelope>
+
+            <!-- Example of kInvis2024 -->
+            <module id="0" posx="-309.11*mm" posy="4.56*mm" posz="639.83*mm" />
+            <module id="1" posx="-315.42*mm" posy="21.25*mm" posz="2068.28*mm" />
+
+        </detector>
+    </detectors>
+
+    <readouts>
+        <readout name="NA64GEMReadout">
+            <segmentation type="NoSegmentation" />
+            <id>system:4,moduleid:16</id>
+        </readout>
+    </readouts>
+
+</lccdd>
+    
