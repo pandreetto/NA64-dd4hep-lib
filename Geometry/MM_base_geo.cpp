@@ -3,8 +3,10 @@
 #include "DDRec/DetectorData.h"
 
 #include <format>
+#include <string>
 
 using namespace dd4hep;
+using std::string;
 
 static Ref_t create_element(Detector& theDetector, xml_h xml_ent, SensitiveDetector sens_det)
 {
@@ -53,6 +55,7 @@ static Ref_t create_element(Detector& theDetector, xml_h xml_ent, SensitiveDetec
 
     	const int pcbLayers = module.attr<int>(_Unicode(pcbLayers), 2);
     	const int profile = module.attr<int>(_Unicode(profile), 0);
+        const string hCombMat = module.attr<string>(_Unicode(hcombMaterial), "Air");
 
     	Assembly modAss { std::format("MMAssembly_{}", module.id()) };
 
@@ -122,7 +125,7 @@ static Ref_t create_element(Detector& theDetector, xml_h xml_ent, SensitiveDetec
     	Box epoBox { Witdh * 0.5, Height * 0.5, epoThick * 0.5 };
     	Volume epoVol { "EpoxyVol", epoBox, theDetector.material("FR4") };
     	Box hcBox { Witdh * 0.5, Height * 0.5, hcombThick * 0.5 };
-    	Volume hcVol { "HoneycombVol", hcBox, theDetector.material("Air") };
+        Volume hcVol { "HoneycombVol", hcBox, theDetector.material(hCombMat) };
     	Box botBox { Witdh * 0.5, Height * 0.5, botThick * 0.5 };
     	Volume botVol { "BottomVol", botBox, theDetector.material("Copper") };
 

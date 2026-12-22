@@ -52,6 +52,17 @@
                     plThickness="0.075*mm" epoxyThickness="0.05*mm"
                     hcombThickness="3.0*mm" bottomThickness="0.005*mm"/>
 
+            <!-- Example of MicromegasDesign::kSmall2016 -->
+            <module id="3" profile="0"
+                    posx="3.91*mm" posy="15.74*mm" posz="-16891.05*mm"
+                    width="150.*mm" height="150.*mm" depth="11.5*mm"
+                    activeWidth="80.0*mm" activeHeight="80.0*mm"
+                    activeRotation="-45.0*degree" copperThickness="0.035*mm"
+                    readoutThickness="0.018*mm" pcbThickness="0.075*mm"
+                    plThickness="0.1*mm" epoxyThickness="0.1*mm"
+                    hcombThickness="3.0*mm" hcombMaterial="FR4"
+                    bottomThickness="0.018*mm"/>
+
         </detector>
     </detectors>
 
