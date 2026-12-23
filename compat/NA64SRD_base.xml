@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+<lccdd>
+    <define>
+        <constant name="SRDDefWidth" value="60.0*mm" />
+        <constant name="SRDDefHeight" value="80.0*mm" />
+        <constant name="SRDDefCounterDepth" value="0.11*cm" />
+        <constant name="SRDDefLayers1" value="100" />
+        <constant name="SRDDefLayers2" value="100" />
+    </define>
+
+    <display>
+        <vis name="SRDDefaultVis" alpha="1.0" r="0.0" g="0.0" b="0.0" showDaughters="true" visible="false"/>
+     </display>
+
+    <detectors>
+        <detector id="6" name="NA64SRD" type="NA6SRD_base" readout="NA64SRDReadout">
+            <envelope vis="SRDDefaultVis">
+                <shape type="Assembly"/>
+            </envelope>
+
+            <module id="0" posx="-309.11*mm" posz="32.95*mm" />
+        </detector>
+    </detectors>
+
+    <readouts>
+        <readout name="NA64SRDReadout">
+            <segmentation type="NoSegmentation" />
+            <id>system:4,moduleid:8,layerid:8</id>
+        </readout>
+    </readouts>
+
+</lccdd>
