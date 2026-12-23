@@ -11,11 +11,11 @@ static Ref_t create_element(Detector& theDetector, xml_h xml_ent, SensitiveDetec
     xml_det_t x_det = xml_ent;
     sens_det.setType( "GEM" );
 
-    const double defWidth = theDetector.constant<double>("DefWidth");
-    const double defHeight = theDetector.constant<double>("DefHeight");
-    const double defDepth = theDetector.constant<double>("DefDepth");
-    const double defBodyDepth = theDetector.constant<double>("DefBodyDepth");
-    const double defCopperThick = theDetector.constant<double>("DefCopperThickness");
+    const double defWidth = theDetector.constant<double>("GEMDefWidth");
+    const double defHeight = theDetector.constant<double>("GEMDefHeight");
+    const double defDepth = theDetector.constant<double>("GEMDefDepth");
+    const double defBodyDepth = theDetector.constant<double>("GEMDefBodyDepth");
+    const double defCopperThick = theDetector.constant<double>("GEMDefCopperThickness");
 
     DetElement subdet(x_det.nameStr(), x_det.id());
     Volume envelope = dd4hep::xml::createPlacedEnvelope(theDetector, xml_ent, subdet);

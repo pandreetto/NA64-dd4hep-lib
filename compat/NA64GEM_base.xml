@@ -3,11 +3,11 @@
 <lccdd>
 
     <define>
-        <constant name="DefWidth" value="102.4*mm" />
-        <constant name="DefHeight" value="102.4*mm" />
-        <constant name="DefDepth" value="5.3*mm" />
-        <constant name="DefBodyDepth" value="1.2*mm" />
-        <constant name="DefCopperThickness" value="0.005*mm" />
+        <constant name="GEMDefWidth" value="102.4*mm" />
+        <constant name="GEMDefHeight" value="102.4*mm" />
+        <constant name="GEMDefDepth" value="5.3*mm" />
+        <constant name="GEMDefBodyDepth" value="1.2*mm" />
+        <constant name="GEMDefCopperThickness" value="0.005*mm" />
     </define>
 
     <display>
